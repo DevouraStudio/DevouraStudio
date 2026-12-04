@@ -44,21 +44,22 @@ const CONFIG = {
   stack: [
     { name: 'HTML5', icon: 'HTML', logo: 'assets/icons/HTML.svg', text: 'HTML' },
     { name: 'CSS3', icon: 'CSS', logo: 'assets/icons/CSS.svg', text: 'CSS' },
+    { name: 'JavaScript', icon: 'JavaScript', logo: 'assets/icons/JavaScript.svg', text: 'JS' },
     { name: 'Bootstrap', icon: 'Bootstrap', logo: 'assets/icons/Bootstrap.svg', text: 'B' },
+    { name: 'TailwindCSS', icon: 'TailwindCSS', logo: 'assets/icons/TailwindCSS.svg', text: 'Tailwind' },
+    { name: 'React.js', icon: 'React.js', logo: 'assets/icons/React.js.svg', text: 'REACT' },
+    { name: 'Next.js', icon: 'Next.js', logo: 'assets/icons/Next.js.svg', text: 'NEXT' },
+    { name: 'Node.js', icon: 'Node.js', logo: 'assets/icons/Node.js.svg', text: 'NODE' },
     { name: 'Express.js', icon: 'Express.js', logo: 'assets/icons/Express.js.svg', text: 'EX' },
     { name: 'REST API', text: '{}' },
     { name: 'SQL', icon: 'SQL', logo: 'assets/icons/SQL.svg', text: 'SQL' },
     { name: 'PostgreSQL', icon: 'PostgreSQL', logo: 'assets/icons/PostgreSQL.svg', text: 'PSQL' },
+    { name: 'MongoDB', icon: 'MongoDB', logo: 'assets/icons/MongoDB.svg', text: 'MONGO' },
+    { name: 'Bash', icon: 'Bash', logo: 'assets/icons/Bash.svg', text: 'BASH' },
     { name: 'Git', icon: 'Git', logo: 'assets/icons/Git.svg', text: 'GIT' },
     { name: 'GitHub', icon: 'GitHub', logo: 'assets/icons/GitHub.svg', text: 'GH' },
-    { name: 'Bash', icon: 'Bash', logo: 'assets/icons/Bash.svg', text: 'BASH' },
     { name: 'Claude', icon: 'Claude', logo: 'assets/icons/Claude.svg', text: 'Claude' },
     { name: 'ChatGPT', icon: 'ChatGPT', logo: 'assets/icons/ChatGPT.svg', text: 'GPT' },
-    { name: 'JavaScript', icon: 'JavaScript', logo: 'assets/icons/JavaScript.svg', text: 'JS' },
-    { name: 'React.js', icon: 'React.js', logo: 'assets/icons/React.js.svg', text: 'REACT' },
-    { name: 'Next.js', icon: 'Next.js', logo: 'assets/icons/Next.js.svg', text: 'NEXT' },
-    { name: 'Node.js', icon: 'Node.js', logo: 'assets/icons/Node.js.svg', text: 'NODE' },
-    { name: 'MongoDB', icon: 'MongoDB', logo: 'assets/icons/MongoDB.svg', text: 'MONGO' },
     { name: 'Wordpress', icon: 'Wordpress', logo: 'assets/icons/Wordpress.svg', text: 'WP' },
     { name: 'Elementor', icon: 'Elementor', logo: 'assets/icons/Elementor.svg', text: 'ELEMENTOR' },
     { name: 'Figma', icon: 'Figma', logo: 'assets/icons/Figma.svg', text: 'FIGMA' }
@@ -79,8 +80,8 @@ const CONFIG = {
     { slug: 'ReactFinalCountdown', title: 'React Final Countdown', tag: 'React - Countdown Timer Game', url: 'https://devoura.ir/react-final-countdown/' },
     { slug: 'ReactTodoList', title: 'React Todo List', tag: 'React - Todo List Web Application', url: 'https://devoura.ir/react-todo-list/' },
     { slug: 'ReactQuiz', title: 'React Quiz', tag: 'React - A Tiny Quiz Web Application', url: 'https://devoura.ir/react-quiz/' },
-    { slug: 'ReactSpaceTourism', title: 'React Space Tourism', tag: 'React - A Cosmic Single-Page Application (SPA)', url: 'https://devoura.ir/react-space-tourism/' },
-    { slug: 'ComingSoon', title: 'Coming Soon...', tag: 'Coming Soon...', url: '#' }
+    { slug: 'ReactSpaceTourism', title: 'React Space Tourism', tag: 'React - A Cosmic Single-Page Application (SPA)', url: 'https://devoura.ir/react-space-tourism/' }
+    // { slug: 'ComingSoon', title: 'Coming Soon...', tag: 'Coming Soon...', url: '#' }
   ]
 };
 
