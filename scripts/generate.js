@@ -25,7 +25,7 @@ const CONFIG = {
   location: 'Tehran, IR',
   status: 'Designing, Developing, Deploying',
   website: 'www.devoura.ir',
-  email: 'linkedinmiran@gmail.com',
+  email: 'devourastudio@gmail.com',
   welcome: 'Welcome To Devoura Studio!',
   logo: 'assets/icons/logo',
   featured: {
@@ -56,6 +56,7 @@ const CONFIG = {
     { name: 'ChatGPT', icon: 'ChatGPT', logo: 'assets/icons/ChatGPT.svg', text: 'GPT' },
     { name: 'JavaScript', icon: 'JavaScript', logo: 'assets/icons/JavaScript.svg', text: 'JS' },
     { name: 'React.js', icon: 'React.js', logo: 'assets/icons/React.js.svg', text: 'REACT' },
+    { name: 'Next.js', icon: 'Next.js', logo: 'assets/icons/Next.js.svg', text: 'NEXT' },
     { name: 'Node.js', icon: 'Node.js', logo: 'assets/icons/Node.js.svg', text: 'NODE' },
     { name: 'MongoDB', icon: 'MongoDB', logo: 'assets/icons/MongoDB.svg', text: 'MONGO' },
     { name: 'Wordpress', icon: 'Wordpress', logo: 'assets/icons/Wordpress.svg', text: 'WP' },
@@ -78,6 +79,7 @@ const CONFIG = {
     { slug: 'ReactFinalCountdown', title: 'React Final Countdown', tag: 'React - Countdown Timer Game', url: 'https://devoura.ir/react-final-countdown/' },
     { slug: 'ReactTodoList', title: 'React Todo List', tag: 'React - Todo List Web Application', url: 'https://devoura.ir/react-todo-list/' },
     { slug: 'ReactQuiz', title: 'React Quiz', tag: 'React - A Tiny Quiz Web Application', url: 'https://devoura.ir/react-quiz/' },
+    { slug: 'ReactSpaceTourism', title: 'React Space Tourism', tag: 'React - A Cosmic Single-Page Application (SPA)', url: 'https://devoura.ir/react-space-tourism/' },
     { slug: 'ComingSoon', title: 'Coming Soon...', tag: 'Coming Soon...', url: '#' }
   ]
 };
