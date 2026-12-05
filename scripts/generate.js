@@ -29,16 +29,16 @@ const CONFIG = {
   welcome: 'Welcome To Devoura Studio!',
   logo: 'assets/icons/logo',
   featured: {
-    title: 'Yelpcamp',
-    badge: 'Flagship',
-    screenLabel: 'Yelpcamp - PREVIEW',
-    image: 'assets/projects/Yelpcamp',
-    tagline: 'A Campground Discovery Web Application',
+    title: 'React Space Tourism',
+    badge: 'Front-End Flagship',
+    screenLabel: 'React Space Tourism - PREVIEW',
+    image: 'assets/projects/ReactSpaceTourism',
+    tagline: 'A Responsive, Single-Page Space Tourism Application',
     description:
-      'A full-stack campground discovery and review application where users can browse campgrounds, view photo galleries and interactive maps, search listings, leave star-rated reviews, and manage their own listings. Built with Node.js, Express, and MongoDB.',
-    tags: ['HTML', 'CSS', 'JavaScript', 'Bootstrap', 'Node.js', 'Express.js', 'MongoDB', 'ejs', '...'],
-    demo: 'https://devoura.ir/yelpcamp',
-    repo: 'https://github.com/DevouraStudio/Yelpcamp'
+      'A Responsive Space Tourism Website Where Users Can Explore Destinations, Discover Crew Members, And Learn About Space Technology. Built With React, React Router, And Tailwind CSS, Featuring Dynamic Routing, Reusable Components, And Responsive Design.',
+    tags: ['HTML', 'CSS', 'JavaScript', 'React', 'React-Router', 'TailwindCSS', 'Million.js', 'Vite', '...'],
+    demo: 'https://react-space-tourism-phi.vercel.app/',
+    repo: 'https://github.com/DevouraStudio/React-Space-Tourism'
   },
   // A stack item is a plain name, or an object: { name, icon: 'simple-icons-slug', logo: 'assets/icons/x.svg', text: 'AB' }
   stack: [
