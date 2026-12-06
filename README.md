@@ -10,7 +10,7 @@
 
 <br/>
 
-<a href="https://devoura.ir/yelpcamp"><img src="assets/btn-demo.svg" height="40" alt="Live demo"/></a> <a href="https://github.com/DevouraStudio/Yelpcamp"><img src="assets/btn-repo.svg" height="40" alt="GitHub"/></a>
+<a href="https://react-space-tourism-phi.vercel.app/"><img src="assets/btn-demo.svg" height="40" alt="Live demo"/></a> <a href="https://github.com/DevouraStudio/React-Space-Tourism"><img src="assets/btn-repo.svg" height="40" alt="GitHub"/></a>
 
 <br/>
 
@@ -34,7 +34,7 @@
 <a href="https://devoura.ir/react-final-countdown/"><img src="assets/cards/ReactFinalCountdown.svg" width="196" alt="React Final Countdown"/></a>
 <a href="https://devoura.ir/react-todo-list/"><img src="assets/cards/ReactTodoList.svg" width="196" alt="React Todo List"/></a>
 <a href="https://devoura.ir/react-quiz/"><img src="assets/cards/ReactQuiz.svg" width="196" alt="React Quiz"/></a>
-<img src="assets/cards/ComingSoon.svg" width="196" alt="Coming Soon..."/>
+<a href="https://devoura.ir/react-space-tourism/"><img src="assets/cards/ReactSpaceTourism.svg" width="196" alt="React Space Tourism"/></a>
 
 <br/>
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -46,12 +46,3 @@
 <img src="assets/footer.svg" width="100%" alt="Footer"/>
 
 </div>
-
-<!-- Animated Vibe-Coded Attribution -->
-<p align="center">
-  <img
-    src="assets/vibe-coded.svg"
-    alt="Vibe-Coded With Creativity & Purpose By Devoura Studio"
-    width="100%"
-  />
-</p>
